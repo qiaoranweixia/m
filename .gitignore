@@ -29,3 +29,13 @@ Thumbs.db
 
 # Node.js (如果有项目)
 node_modules/
+
+# 子项目（独立 Git 仓库）
+stm32-blink/
+stm32-car/
+
+# Windows 路径残留
+"C:\Users\MX\.openclaw\workspace/"
+
+# Bootstrap (一次性文件)
+BOOTSTRAP.md
