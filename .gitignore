@@ -1,0 +1,31 @@
+# OpenClaw 工作区 Git 忽略
+
+# 敏感配置
+.openclaw/
+*.env
+*.key
+*.secret
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.bak
+.cache/
+
+# 图片快照（可选）
+camera_snapshot*.jpg
+camera_now.jpg
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node.js (如果有项目)
+node_modules/
