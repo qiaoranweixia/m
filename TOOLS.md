@@ -37,4 +37,11 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 
 ---
 
+## 飞书配置
+
+- **App ID:** `cli_a92c1d1f867a9cee`
+- **用户 Open ID:** `ou_64ef4279e02c8a216082860ca3970f08`
+
+---
+
 Add whatever helps you do your job. This is your cheat sheet.

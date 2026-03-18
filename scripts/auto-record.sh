@@ -53,3 +53,9 @@ $(openclaw cron list 2>&1 | head -20)
 EOF
 
 echo "✅ 系统记录已更新：$RECORD_FILE"
+
+# 任务完成后自动上传到 GitHub
+if [ -f "$HOME/openclaw-workspace/scripts/auto-upload-on-complete.sh" ]; then
+    echo "📦 触发自动上传..."
+    bash "$HOME/openclaw-workspace/scripts/auto-upload-on-complete.sh" &
+fi
